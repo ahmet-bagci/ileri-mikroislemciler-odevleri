@@ -1,0 +1,9 @@
+# CCS derleme çıktıları
+Debug/
+Release/
+
+# SharpDevelop / Visual Studio derleme çıktıları
+bin/
+obj/
+*.user
+*.suo
